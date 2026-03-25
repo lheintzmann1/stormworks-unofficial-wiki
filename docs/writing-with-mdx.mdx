@@ -1,0 +1,46 @@
+---
+sidebar_position: 23
+---
+
+# Writing with MDX
+
+MDX lets you combine Markdown and React components in the same wiki page.
+
+This wiki uses `.mdx` for documentation pages by default.
+
+## Frontmatter example
+
+```mdx
+---
+title: Diesel Starter Checklist
+sidebar_position: 30
+---
+```
+
+## MDX example
+
+```mdx
+import Admonition from '@theme/Admonition';
+
+# Diesel Starter Checklist
+
+<Admonition type="tip" title="Before testing">
+  Verify battery charge and fuel routing.
+</Admonition>
+
+- Confirm starter is wired to a valid power bus
+- Confirm engine receives air + fuel
+- Confirm clutch and throttle logic states
+```
+
+## Why MDX is useful
+
+- Reusable callouts and structured tips
+- Embedded React UI fragments
+- Advanced educational pages with richer layout
+
+## Keep it maintainable
+
+- Avoid over-complicated custom components
+- Keep examples focused and game-relevant
+- Prefer readability over flashy JSX

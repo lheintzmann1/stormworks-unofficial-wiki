@@ -1,0 +1,58 @@
+---
+sidebar_position: 2
+---
+
+# Getting Started
+
+## Local development
+
+1. Install Node.js 20+
+1. Install dependencies:
+
+```bash
+npm ci
+```
+
+1. Run the dev server:
+
+```bash
+npm run start
+```
+
+The site will be available at [http://localhost:3000](http://localhost:3000).
+
+## Build for production
+
+```bash
+npm run build
+```
+
+The output is generated in the `build/` folder.
+
+## GitHub Pages deployment
+
+This repository includes a workflow at `.github/workflows/deploy.yml`.
+
+Deployment flow:
+
+- Push to `main`
+- GitHub Action builds the site
+- Static files are published to `gh-pages`
+
+In your repository settings, enable GitHub Pages and choose:
+
+- **Source**: Deploy from a branch
+- **Branch**: `gh-pages` / `/ (root)`
+
+After the first successful workflow run, your site URL is:
+
+- `https://<organizationName>.github.io/<projectName>/`
+
+Those values come from [docusaurus.config.ts](../docusaurus.config.ts):
+
+- `organizationName`
+- `projectName`
+
+For this repository, that is:
+
+- [https://lheintzmann1.github.io/stormworks-unofficial-wiki/](https://lheintzmann1.github.io/stormworks-unofficial-wiki/)
